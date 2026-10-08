@@ -78,7 +78,23 @@ body {
 address {
 	font-style: normal;
 	color: var(--muted);
-	margin-bottom: 24px;
+	margin-bottom: 8px;
+}
+
+.mail {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+	margin: 0 0 24px;
+	color: var(--muted);
+}
+
+.mail svg {
+	width: 16px;
+	height: 16px;
+	flex: none;
+	fill: currentColor;
+	opacity: .7;
 }
 
 .actions {

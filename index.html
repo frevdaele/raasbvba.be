@@ -4,7 +4,7 @@
 	<meta charset="utf-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1">
 	<title>Carrefour Market Gavere &amp; Zottegem</title>
-	<meta name="description" content="Carrefour Market Gavere (RAAS bv) en Carrefour Market Zottegem (Lamoraal bv): adressen en contactgegevens.">
+	<meta name="description" content="Carrefour Market Gavere (RAAS bv) en Carrefour Market Zottegem (LAMORAAL bv): adressen en contactgegevens.">
 	<meta name="theme-color" content="#e2001a">
 	<link rel="icon" href="logo.jpg">
 	<link rel="stylesheet" href="style.css">
@@ -19,6 +19,7 @@
 			Kasteeldreef 19<br>
 			9890 Gavere
 		</address>
+		<p class="mail"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2zm0 4-8 5-8-5V6l8 5 8-5z"/></svg><span data-m="eb.erevagruoferrac|ofni">info [at] carrefourgavere [punt] be</span></p>
 		<div class="actions">
 			<a class="btn btn-primary" href="tel:+3293843028">
 				<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>
@@ -38,6 +39,7 @@
 			Heldenlaan 21<br>
 			9620 Zottegem
 		</address>
+		<p class="mail"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2zm0 4-8 5-8-5V6l8 5 8-5z"/></svg><span data-m="eb.megettozruoferrac|ofni">info [at] carrefourzottegem [punt] be</span></p>
 		<div class="actions">
 			<a class="btn btn-primary" href="tel:+3293600285">
 				<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>
@@ -54,13 +56,19 @@
 <footer class="companies">
 	<div>
 		<strong>RAAS bv</strong>
-		<span>BE 0422.804.093</span>
+		<span>BTW BE 0422.804.093</span>
 	</div>
 	<div>
-		<strong>Lamoraal bv</strong>
-		<span>BE 0420.712.952</span>
+		<strong>LAMORAAL bv</strong>
+		<span>BTW BE 0420.712.952</span>
 	</div>
 </footer>
 
+<script>
+document.querySelectorAll('[data-m]').forEach(function (el) {
+	var p = el.getAttribute('data-m').split('|');
+	el.textContent = p[1].split('').reverse().join('') + String.fromCharCode(64) + p[0].split('').reverse().join('');
+});
+</script>
 </body>
 </html>
